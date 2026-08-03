@@ -1,6 +1,8 @@
 
 ## 🌱 Smart Garden Dashboard
 
+Demonstration Video - https://youtu.be/Z-W2VYt0Dpo
+
 An IoT-enabled smart irrigation and monitoring system designed to support sustainable urban gardening.
 This project combines real-time sensor monitoring, automated irrigation control, and a modern web interface using Next.js, Supabase, and MQTT.
 
